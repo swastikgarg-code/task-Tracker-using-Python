@@ -1,0 +1,22 @@
+STUDENT AND PROJECT DETAILS
+
+Student Name: Swastik
+College / University: K.R. Mangalam University
+Course: B.Tech CSE (Data Science)
+Semester: 1st Semester
+Roll Number: 2601420005
+Subject: Python Programming
+Teacher: Pankaj Aggarwal
+
+Computer:
+Operating System: Windows 11
+Python: Installed
+Visual Studio Code: Installed
+
+Project:
+Title: Task & Productivity Tracking System
+Theme: Dark
+Submission: PDF report + GitHub repository
+
+Note: Teacher name spelling was normalized from the supplied "Pankaj Aggarwa;" to "Pankaj Aggarwal".
+Please confirm it before final PDF submission.

@@ -1,0 +1,25 @@
+Spreadsheet runtime warmup failed during python startup
+Traceback (most recent call last):
+  File "/tmp/tmp.QlpUkOUI9D/artifact_tool_v2-2.8.66/artifact_tool/patches/warm_spreadsheet_runtime_on_startup.py", line 26, in warm_spreadsheet_runtime_on_startup
+  File "/tmp/tmp.QlpUkOUI9D/artifact_tool_v2-2.8.66/artifact_tool/spreadsheet_warmup.py", line 785, in warm_spreadsheet_runtime
+  File "/tmp/tmp.QlpUkOUI9D/artifact_tool_v2-2.8.66/artifact_tool/spreadsheet_warmup.py", line 718, in _warm_feature_flows
+  File "/tmp/tmp.QlpUkOUI9D/artifact_tool_v2-2.8.66/artifact_tool/spreadsheet_warmup.py", line 509, in _warm_drawing_and_image_flows
+  File "/tmp/tmp.QlpUkOUI9D/artifact_tool_v2-2.8.66/artifact_tool/generated/interface/models.py", line 32861, in bring_to_front
+  File "/tmp/tmp.QlpUkOUI9D/artifact_tool_v2-2.8.66/artifact_tool/rpc/remote.py", line 764, in __call__
+  File "/tmp/tmp.QlpUkOUI9D/artifact_tool_v2-2.8.66/artifact_tool/rpc/client.py", line 175, in call
+artifact_tool.rpc.client.RemoteError: Element ordering requires an owning element collection.
+test_add_task_and_save (test_task_manager.TaskManagerTests.test_add_task_and_save) ... ok
+test_delete_task (test_task_manager.TaskManagerTests.test_delete_task) ... ok
+test_empty_statistics (test_task_manager.TaskManagerTests.test_empty_statistics) ... ok
+test_load_saved_task (test_task_manager.TaskManagerTests.test_load_saved_task) ... ok
+test_reject_empty_title (test_task_manager.TaskManagerTests.test_reject_empty_title) ... ok
+test_reject_invalid_date (test_task_manager.TaskManagerTests.test_reject_invalid_date) ... ok
+test_reject_invalid_priority (test_task_manager.TaskManagerTests.test_reject_invalid_priority) ... ok
+test_search_task (test_task_manager.TaskManagerTests.test_search_task) ... ok
+test_unknown_task_raises_error (test_task_manager.TaskManagerTests.test_unknown_task_raises_error) ... ok
+test_update_task (test_task_manager.TaskManagerTests.test_update_task) ... ok
+
+----------------------------------------------------------------------
+Ran 10 tests in 0.006s
+
+OK

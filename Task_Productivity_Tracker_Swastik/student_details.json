@@ -1,0 +1,18 @@
+{
+    "full_name": "Swastik",
+    "college_university": "K.R. Mangalam University",
+    "course": "B.Tech CSE (Data Science)",
+    "semester": "1st Semester",
+    "roll_number": "2601420005",
+    "subject": "Python Programming",
+    "teacher": "Pankaj Aggarwal",
+    "operating_system": "Windows 11",
+    "python_installed": true,
+    "vs_code_installed": true,
+    "application_theme": "Dark",
+    "project_title": "Task & Productivity Tracking System",
+    "submission": [
+        "PDF",
+        "GitHub"
+    ]
+}
